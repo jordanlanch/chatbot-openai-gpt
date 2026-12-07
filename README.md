@@ -1,6 +1,6 @@
 # Simple Chatbot with OpenAI
 
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/chatbot-openai-gpt.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/chatbot-openai-gpt.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/chatbot-openai-gpt`.
 
 An interactive command-line chatbot powered by OpenAI's GPT models with streaming support and conversation history management.
 
